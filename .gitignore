@@ -1,0 +1,22 @@
+## Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.venv/
+venv/
+
+## Jupyter
+.ipynb_checkpoints/
+
+## IDEs
+.idea/
+.vscode/
+
+## OS
+Thumbs.db
+Desktop.ini
